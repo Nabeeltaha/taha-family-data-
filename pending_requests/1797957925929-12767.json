@@ -1,0 +1,32 @@
+{
+  "type": "update",
+  "memberId": "1794604131960329",
+  "memberName": "ريم",
+  "name": "ريم",
+  "gender": "female",
+  "birthYear": "1991",
+  "isAlive": true,
+  "deathYear": "",
+  "isMartyr": false,
+  "isRevolutionMartyr": false,
+  "isMujahid": false,
+  "isRevolutionMujahid": false,
+  "fatherName": "صبحي",
+  "fatherId": "1789119355239325",
+  "motherName": "مريم النجار",
+  "isSingle": false,
+  "wives": [],
+  "husband": {
+    "name": "بسام طه",
+    "marriageDate": "2013"
+  },
+  "education": "هندسة معمارية",
+  "currentJob": "محافظة ريف دمشق مديرية الخدمات الفنية",
+  "previousJobs": [],
+  "positions": [],
+  "bio": "",
+  "phone": "",
+  "submittedAt": "2026-12-22T16:45:25.052Z",
+  "requestId": "1797957925929-12767",
+  "photoPath": null
+}
