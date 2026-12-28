@@ -1,0 +1,32 @@
+{
+  "type": "update",
+  "memberId": "1798374453890783",
+  "memberName": "أمل",
+  "name": "أمل",
+  "gender": "female",
+  "birthYear": "1964",
+  "isAlive": true,
+  "deathYear": "",
+  "isMartyr": false,
+  "isRevolutionMartyr": false,
+  "isMujahid": false,
+  "isRevolutionMujahid": false,
+  "fatherName": "صالح",
+  "fatherId": "39",
+  "motherName": "مريم الحوري",
+  "isSingle": false,
+  "wives": [],
+  "husband": {
+    "name": "ياسين الحلبوني",
+    "marriageDate": "١٩٨٦"
+  },
+  "education": "بكالوريس أدب فرنسي - إجازه في القرآن الكريم -",
+  "currentJob": "",
+  "previousJobs": [],
+  "positions": [],
+  "bio": "",
+  "phone": "",
+  "submittedAt": "2026-12-28T14:45:24.822Z",
+  "requestId": "1798469125749-55792",
+  "photoPath": null
+}
